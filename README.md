@@ -8,7 +8,7 @@ I'm a Chicago-based developer who believes TypeScript + Bun can solve 95% of you
 
 ## What I'm Building
 
-Check out my **commit graph** if you want to see what "too much free time" looks like in GitHub contributions. I put a lot of work into my passion projects, though most of them stay private because they're either internal stuff or too messy for public consumption.
+Check out my **commit graph** if you want to see what "too much free time" looks like in GitHub contributions. I put a lot of work into my passion projects, though most of them stay private because they're either private or too messy for public consumption.
 
 ### The \*-lol Series
 
@@ -18,7 +18,7 @@ My public repos follow the highly professional "\*-lol" naming convention. These
 
 **[data-lol](https://github.com/Ogyeet10/data-lol)** - My teacher (Mr. Stone) had these Python scripts we needed to run for class, but I didn't feel like waiting a whole minute for the web running environment to load on my Chromebook every single time just to run a simple script. So naturally, I ported the entire thing to NextJS, made it look actually good, and deployed it.
 
-Most of my other repositories are private because they're either internal projects or experimental code that's too messy for public consumption. I have standards... sometimes.
+Most of my other repositories are private because they're either personal projects or experimental code that's too messy for public consumption. I have standards... sometimes.
 
 ## Current Obsession
 
